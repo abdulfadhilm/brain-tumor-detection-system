@@ -161,7 +161,7 @@ The trained model and medical datasets are not included in the public repository
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/abdulfadhil/brain-tumor-detection-system.git
+git clone https://github.com/abdulfadhilm/brain-tumor-detection-system.git
 cd brain-tumor-detection-system
 ```
 
